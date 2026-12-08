@@ -11,3 +11,4 @@ Este repositorio tambien publica los parches que la mesa instala sola (solo arch
 La oficina web (`index.html`, `data/`, `icons/`, etc.) no forma parte del parche y no se borra al publicar una actualizacion.
 <!-- mesa-actualizaciones:fin -->
 
+
